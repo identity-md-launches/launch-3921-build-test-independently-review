@@ -1,0 +1,10 @@
+{
+  "kind": "evm_contracts",
+  "contracts": [
+    {
+      "contract": "PlaneLyricCellNFT",
+      "constructorArgs": []
+    }
+  ],
+  "notes": "PlaneLyricCellNFT takes no constructor arguments. Its constructor fixes the existing Sepolia PlaneSoundNFT address at 0xE059a4E65541DF3020D3d9b127Bcf96e6cA6C839 and the treasury at 0x293a101C65A367263141E0F354f1c6fCD190CEf3. The contract has no admin roles and requires no initialization after deployment."
+}
