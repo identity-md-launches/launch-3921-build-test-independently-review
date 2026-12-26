@@ -1,0 +1,13 @@
+{
+  "chainId": 11155111,
+  "blockNumber": 12418727,
+  "address": "0xe059a4e65541df3020d3d9b127bcf96e6ca6c839",
+  "runtimeBytes": 20975,
+  "runtimeKeccak256": "0x30d04101248b4443a5d6845aec2df85780c3f5719dadba04fb5c3291165a6417",
+  "name": "Tiled Planes Sound World",
+  "symbol": "PLNSND",
+  "totalSupply": 0,
+  "referenceCommit": "c33ac768",
+  "observationDateUTC": "2026-12-26",
+  "limitations": "Read-only observation, not explorer source verification. Fork integration tests mint only in local fork state."
+}
